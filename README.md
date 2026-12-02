@@ -3,20 +3,10 @@ The classic themes applet from Windows XP.
 
 ## To-do
 - [x] Themes page
-    - [x] "Save As" and "Delete" buttons
-    - [x] Loading custom `.theme` files (browse)
 - [x] Desktop page
-    - [x] Render wallpaper position in the preview
-    - [x] "Customize Desktop" (recreate ?)
 - [x] Screen Saver page
 - [x] Appearance page
-    - [x] Save custom schemes (?)
-    - [x] Effects dialog
-        - [x] Detect large icons
-    - [x] Advanced dialog
-        - [x] Detect clicks on the preview, and select item accordingly
 - [x] Settings page
-    - [x] Implement preview
     - [ ] "Troubleshoot..." button
     - [x] "Advanced" button
 
